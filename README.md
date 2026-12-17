@@ -22,17 +22,6 @@
 
 ---
 
-### 💼 Experience
-
-* **🏢 Software Engineer @ HawarIT Limited** *(2023 – Present)*  
-  Building enterprise web applications (`.NET Core`, `Angular`, `PostgreSQL`, `SQL Server`, `MongoDB`) with offshore teams in the Netherlands.
-* **🎓 Industrial Instructor @ Islamic University of Technology (IUT)** *(2023 – Present)*  
-  Mentoring undergrads in **SWE 4506: Design Project I** on system design, software architecture, and responsible AI workflows.
-
-> 👉 *For full roles and career history, visit my [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE).*
-
----
-
 ### 📊 Skill Proficiency
 
 #### ⚙️ Backend & Enterprise Engineering
@@ -54,6 +43,15 @@
 | **PyTorch / Scikit-learn** | `███████░░░` **75%** |
 | **Docker / Git / CI-CD** | `███████░░░` **75%** |
 | **System Design & Architecture** | `████████░░` **80%** |
+
+---
+
+### 💼 Experience
+
+* **🏢 Software Engineer @ HawarIT Limited** *(2023 – Present)*  
+  Building enterprise web applications (`.NET Core`, `Angular`, `PostgreSQL`, `SQL Server`, `MongoDB`) with offshore teams in the Netherlands.
+* **🎓 Industrial Instructor @ Islamic University of Technology (IUT)** *(2023 – Present)*  
+  Mentoring undergrads in **SWE 4506: Design Project I** on system design, software architecture, and responsible AI workflows.
 
 ---
 
