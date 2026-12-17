@@ -1,10 +1,8 @@
-<!-- Clean, Reliable Header -->
 <div align="center">
   <h1>Adnan Abdullah</h1>
   <p><b>Full-Stack Software Engineer</b> &nbsp;·&nbsp; <b>AI &amp; NLP Researcher</b> &nbsp;·&nbsp; <b>Industrial Instructor</b></p>
 </div>
 
-<!-- Animated Typing SVG (Sized cleanly to avoid clipping) -->
 <div align="center">
   <a href="https://github.com/aSquareFlash">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=2563EB&center=true&vCenter=true&width=620&height=36&lines=.NET+Core+%2B+Angular+%2B+PostgreSQL;Enterprise+Apps+for+Netherlands+Teams;Bangla+Spoken+QA+%26+Human-Centered+AI;Mentoring+Undergrads+at+IUT" alt="Typing SVG" />
@@ -22,84 +20,44 @@
   <img src="https://komarev.com/ghpvc/?username=aSquareFlash&color=blueviolet&style=for-the-badge&label=Profile+Views" />
 </div>
 
-<br/>
-
 ---
 
-### 💼 Experience &amp; Academic Impact
+### 💼 Experience
 
-<table>
-  <tr>
-    <td width="34%" valign="top">
-      <h3>🏢 HawarIT Limited</h3>
-      <p><b>Software Engineer</b><br/><i>Oct 2023 – Present · Dhaka</i></p>
-      <p><b>Graduate Software Engineer</b><br/><i>May 2023 – Oct 2023 · Dhaka</i></p>
-      <code>.NET Core</code> <code>C#</code> <code>Angular</code><br/>
-      <code>PostgreSQL</code> <code>SQL Server</code> <code>MongoDB</code><br/>
-      <code>Playwright</code> <code>xUnit</code>
-    </td>
-    <td width="66%" valign="top">
-      <p>Collaborating offshore with engineering teams in the <b>Netherlands</b> to build, scale, and maintain mission-critical enterprise web platforms—including <b>Impact Online</b> and <b>Utrecht Municipality DMS</b>.</p>
-      <ul>
-        <li><b>Full-Stack &amp; API Architecture:</b> Engineered modular backend services, APIs, and responsive Angular interfaces focused on reliability, clean code, and maintainability.</li>
-        <li><b>Data &amp; Query Optimization:</b> Designed relational and document schemas across PostgreSQL, SQL Server, and MongoDB for high-integrity enterprise workflows.</li>
-        <li><b>Quality &amp; Automation:</b> Authored automated end-to-end and unit test suites using Playwright and xUnit, alongside code reviews and performance tuning.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <h3>🎓 Islamic University of Technology</h3>
-      <p><b>Industrial Instructor (Part-time)</b><br/><i>2023 – Present · Gazipur/Dhaka</i></p>
-      <code>SWE 4506</code> <code>System Design</code><br/>
-      <code>Software Architecture</code> <code>AI Workflows</code>
-    </td>
-    <td width="66%" valign="top">
-      <p>Mentored undergraduate student teams across three academic years in <b>SWE 4506: Design Project I</b> while working full-time in industry.</p>
-      <ul>
-        <li><b>Architecture &amp; Lifecycle Guidance:</b> Guided teams from requirement gathering and system design to delivery and disciplined engineering practices.</li>
-        <li><b>Responsible AI in Engineering:</b> Helped students adopt AI-assisted development tools effectively while maintaining architectural ownership and code quality.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+* **🏢 Software Engineer @ HawarIT Limited** *(2023 – Present)*  
+  Building enterprise web applications (`.NET Core`, `Angular`, `PostgreSQL`, `SQL Server`, `MongoDB`) with offshore teams in the Netherlands.
+* **🎓 Industrial Instructor @ Islamic University of Technology (IUT)** *(2023 – Present)*  
+  Mentoring undergrads in **SWE 4506: Design Project I** on system design, software architecture, and responsible AI workflows.
+
+> 👉 *For full roles and career history, visit my [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE).*
 
 ---
 
 ### 📊 Skill Proficiency
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+#### ⚙️ Backend & Enterprise Engineering
 
-#### ⚙️ Backend &amp; Enterprise Engineering
 | Skill | Proficiency |
 | :--- | :--- |
 | **C# / .NET Core** | `█████████░` **90%** |
 | **Angular / TypeScript** | `████████░░` **85%** |
 | **PostgreSQL / SQL Server** | `████████░░` **85%** |
-| **MongoDB &amp; Data Modeling** | `███████░░░` **75%** |
+| **MongoDB & Data Modeling** | `███████░░░` **75%** |
 | **Playwright / xUnit** | `████████░░` **80%** |
 
-    </td>
-    <td width="50%" valign="top">
+#### 🧠 AI / ML, NLP & Core CS
 
-#### 🧠 AI / ML, NLP &amp; Core CS
 | Skill | Proficiency |
 | :--- | :--- |
 | **Python** | `████████░░` **85%** |
 | **Hugging Face / Transformers** | `████████░░` **80%** |
 | **PyTorch / Scikit-learn** | `███████░░░` **75%** |
 | **Docker / Git / CI-CD** | `███████░░░` **75%** |
-| **System Design &amp; Architecture** | `████████░░` **80%** |
-
-    </td>
-  </tr>
-</table>
+| **System Design & Architecture** | `████████░░` **80%** |
 
 ---
 
-### 🛠️ Tech Stack Badges
+### 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
@@ -124,9 +82,9 @@
 
 ---
 
-### 🔬 Research Experience &amp; Interests
+### 🔬 Research Experience & Interests
 
-**Interests:** `Agentic AI` · `Human-Centered AI` · `AI for Software Engineering` · `Natural Language Processing` · `Trustworthy &amp; Reliable AI`
+**Interests:** `Agentic AI` · `Human-Centered AI` · `AI for Software Engineering` · `Natural Language Processing` · `Trustworthy & Reliable AI`
 
 <details>
   <summary><b>📌 Undergraduate Thesis: BTSQA — Bangla Spoken Question Answering Architecture</b></summary>
@@ -136,12 +94,8 @@
     <li><b>Supervisor:</b> Dr. Md. Azam Hossain, Associate Professor, CSE, IUT</li>
     <li><b>Datasets Prepared:</b> <b>BNQuAD</b> (~3,000 passages, 15,000 QA pairs) &amp; <b>BSQuAD</b> (~3,000 audio passages, 12,700 QA pairs).</li>
     <li><b>Models Explored:</b> BanglaT5, mT5-base, mT5-small (QA) + Wav2Vec2, Whisper &amp; a word-correction module (ASR).</li>
+    <li><b>Results:</b> Enhanced BanglaT5 achieved <b>73.37% F1 / 55.07% EM</b> on BNQuAD; Integrated ASR + QA achieved <b>53.65% F1 / 38.46% EM</b> on BSQuAD.</li>
   </ul>
-
-  | Pipeline / Model | Benchmark | Result |
-  | :--- | :---: | :---: |
-  | **Enhanced BanglaT5** | BNQuAD | **73.37%** F1 · **55.07%** EM |
-  | **Integrated ASR + QA** | BSQuAD | **53.65%** F1 · **38.46%** EM |
 </details>
 
 <details>
@@ -152,6 +106,6 @@
   </ul>
 </details>
 
-<br/>
+---
 
 > 💡 **Note on My Commit Graph:** Most of my production engineering commits live in **private enterprise repositories** at **HawarIT Limited**, where I build and maintain web applications with offshore teams in the Netherlands. This GitHub profile serves as my interactive portfolio for personal architectures, experiments, and research.
