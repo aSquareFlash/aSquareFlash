@@ -25,8 +25,8 @@
 ### 📊 Skill Proficiency
 
 <table>
-  <tr>
-    <td valign="top" width="50%">
+<tr>
+<td valign="top" width="50%">
 
 #### ⚙️ Backend & Enterprise Engineering
 
@@ -38,8 +38,8 @@
 | **MongoDB & Data Modeling** | `███████░░░` **75%** |
 | **Playwright / xUnit** | `████████░░` **80%** |
 
-    </td>
-    <td valign="top" width="50%">
+</td>
+<td valign="top" width="50%">
 
 #### 🧠 AI / ML, NLP & Core CS
 
@@ -51,10 +51,9 @@
 | **Docker / Git / CI-CD** | `███████░░░` **75%** |
 | **System Design & Architecture** | `████████░░` **80%** |
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
-
 ---
 
 ### 💼 Experience
