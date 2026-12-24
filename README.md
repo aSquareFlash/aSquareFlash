@@ -24,6 +24,10 @@
 
 ### 📊 Skill Proficiency
 
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
 #### ⚙️ Backend & Enterprise Engineering
 
 | Skill | Proficiency |
@@ -34,6 +38,9 @@
 | **MongoDB & Data Modeling** | `███████░░░` **75%** |
 | **Playwright / xUnit** | `████████░░` **80%** |
 
+    </td>
+    <td valign="top" width="50%">
+
 #### 🧠 AI / ML, NLP & Core CS
 
 | Skill | Proficiency |
@@ -43,6 +50,10 @@
 | **PyTorch / Scikit-learn** | `███████░░░` **75%** |
 | **Docker / Git / CI-CD** | `███████░░░` **75%** |
 | **System Design & Architecture** | `████████░░` **80%** |
+
+    </td>
+  </tr>
+</table>
 
 ---
 
