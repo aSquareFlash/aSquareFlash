@@ -54,7 +54,6 @@
 </td>
 </tr>
 </table>
----
 
 ### 💼 Experience
 
